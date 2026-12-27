@@ -5,9 +5,9 @@ under-desk bike controlled by an ESP32 running ESPHome, with a small
 OLED + rotary encoder module as the local UI and everything exposed to Home
 Assistant.
 
-**The original console and handlebars are left intact.** The only thing the
+**The original console and handlebars were removed, but can be reconnected.** The only thing the
 build touches is the 8-pin harness coming up from the base: unplug it from the
-console, plug it into the new controller. Put the harness back and the bike is
+console, plug it into the new controller. Put the harness and handlebar assembly back and the bike is
 stock again.
 
 The bike has no lower control board and no serial bus: the console *is* the
