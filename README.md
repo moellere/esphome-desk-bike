@@ -19,6 +19,16 @@ takes heart rate from a BLE chest strap instead of the grips.
 > ⚠️ Not affiliated with ICON / ProForm. Check everything with a meter before
 > applying power; you are responsible for your own hardware.
 
+![Desk Bike dashboard in Home Assistant: milestone map, current ride, totals and daily charts](homeassistant/dashboard.webp)
+
+| Where | What |
+|---|---|
+| [`desk-bike.yaml`](desk-bike.yaml) | The ESPHome firmware |
+| [`desk_bike_package.yaml`](desk_bike_package.yaml) | Home Assistant package: saved level, totals, ride log |
+| [`homeassistant/`](homeassistant/) | Dashboard and milestone map card |
+| [`perma-half/`](perma-half/) | Board layout and [printed enclosure](perma-half/enclosure/README.md) |
+| [`archive/full-size/`](archive/full-size/) | The earlier full-size build |
+
 ## Bill of materials
 
 | Part | Notes |
@@ -342,8 +352,6 @@ which restarts at 0:00 with the bike.
 
 ### Dashboard
 
-![Desk Bike dashboard in Home Assistant: milestone map, current ride, totals and daily charts](homeassistant/dashboard.webp)
-
 [`homeassistant/`](homeassistant/) has a dashboard with the next milestone on a
 map, the current ride, totals, distance and time per day, and recent rides.
 
@@ -399,3 +407,9 @@ repeated in it.
   a BLE central (strap) and peripheral (FTMS) at once, so budget memory.
 - A power estimate. The console's watts were a lookup of level × cadence; do
   the same in a template sensor once you have numbers you trust.
+
+## License
+
+MIT, see [LICENSE](LICENSE). This project started inside
+[esphome-vivo-desk](https://github.com/moellere/esphome-vivo-desk); its early
+pull requests are there.

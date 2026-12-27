@@ -58,8 +58,8 @@ design is saved on the studio at wirestudio.dorktool.com as `desk-bike`.
 | `desk-bike-fab.zip` | JLCPCB upload bundle from the routed board: Gerbers, drill, BOM, CPL |
 
 ```
-wirestudio-generate proform-xp185/archive/full-size/wirestudio/design.json --strict \
-  --out-ascii proform-xp185/archive/full-size/wirestudio/wiring.txt
+wirestudio-generate wirestudio/design.json --strict \
+  --out-ascii wirestudio/wiring.txt
 ```
 
 The USB-C input and its CC resistors are the `psu` instance of the
