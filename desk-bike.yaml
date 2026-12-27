@@ -87,6 +87,8 @@ substitutions:
 
   # --- ride tracking ---------------------------------------------------------
   encoder_resolution: "1"     # 1, 2 or 4: raise it if one detent moves more than one level
+  pulses_per_rev: "2"         # reed pulses per crank turn. Check it: count your pedal
+                              # turns for 30 s, double that, compare with Cadence
   wheel_circumference_m: "2.105"  # virtual road wheel, 700x25C
   # Virtual gears, one per resistance level: wheel turns per crank turn. A 50T
   # chainring on an 8-speed 28-25-22-19-17-15-13-11 cassette. At 70 rpm that is
@@ -114,7 +116,10 @@ esphome:
     # deep sleep latches the wake pin's pulls; nothing else releases them
     - lambda: |-
         gpio_hold_dis((gpio_num_t) atoi(&"${pin_reed}"[4]));
-        if (id(odometer_m) < 0) id(odometer_m) = id(odometer_revs) * 4.608;
+        if (id(odometer_m) < 0) {          // first boot with gears: convert the old pulse count
+          id(odometer_m) = id(odometer_revs) * 4.608 / ${pulses_per_rev}.0;
+          id(milestones_done) = 0;
+        }
     - script.execute:
         id: ride_carry
         save: false
@@ -200,7 +205,7 @@ globals:
     type: double
     restore_value: yes
     initial_value: '-1'
-  - id: odometer_revs        # before the gears: lifetime crank turns, read once at 4.608 m each
+  - id: odometer_revs        # before the gears: lifetime reed pulses, converted once at boot
     type: uint32_t
     restore_value: yes
     initial_value: '0'
@@ -384,7 +389,7 @@ sensor:
     update_interval: 1s
     lambda: return id(brake_pos);
 
-  # Cadence: one crank magnet -> pulses per minute == rpm
+  # Cadence: reed pulses per minute / pulses per crank turn
   - platform: pulse_meter
     name: "${upper_devicename} Cadence"
     id: cadence
@@ -396,8 +401,10 @@ sensor:
     unit_of_measurement: rpm
     icon: mdi:bike
     accuracy_decimals: 0
-    internal_filter: 200ms   # ignore reed bounce; limits cadence to 300 rpm
+    internal_filter: 200ms   # ignore reed bounce; with 2 pulses per turn, 150 rpm max
     timeout: 4s
+    filters:
+      - lambda: return x / ${pulses_per_rev}.0f;
     total:
       name: "${upper_devicename} Crank Revolutions"
       id: crank_total
@@ -405,6 +412,8 @@ sensor:
       accuracy_decimals: 0
       icon: mdi:counter
       state_class: total_increasing
+      filters:
+        - lambda: return x / ${pulses_per_rev}.0f;
       on_value:
         - lambda: |-
             float delta = x - id(last_crank_total);

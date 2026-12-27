@@ -319,9 +319,13 @@ cover, with one virtual gear per resistance level: a 50T chainring on an 8-speed
 | 7 | 3.85 | 8.10 | 21.2 mph | 30.2 mph |
 | 8 | 4.55 | 9.58 | 25.0 mph | 35.7 mph |
 
+**Check `pulses_per_rev`.** The reed on this bike closes twice per crank turn,
+hence the default of 2. Count your pedal turns for 30 s, double that, and compare
+with Cadence: if the bike reads half your count, use 1.
+
 Change `gear_ratios` or `wheel_circumference_m` to taste. A change only affects
 new distance: the odometer is kept in metres. (Versions before the gears counted
-crank turns at 4.608 m each; those are converted once, on the first boot.)
+reed pulses at 4.608 m each; those are converted once, on the first boot.)
 `use_miles` switches the OLED and milestone text.
 
 - **Ride Distance / Ride Time / Speed** are per session (hold the encoder to
