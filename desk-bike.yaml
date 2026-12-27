@@ -92,6 +92,11 @@ substitutions:
                               # 2.1 -> 4.61 m per pedal stroke, 12 mph at 70 rpm
   use_miles: "true"           # OLED and milestone text; HA converts the sensors itself
 
+  # --- battery sleep (only while the Auto Sleep switch is on) ----------------
+  sleep_after_min: "5"        # deep sleep after this long without pedaling or input
+  ride_gap_min: "15"          # after a longer break, waking starts a new ride
+                              # (same as the ride log in desk_bike_package.yaml)
+
   # --- heart rate ------------------------------------------------------------
   hrm_mac: "00:00:00:00:00:00"  # BLE strap MAC; ESPHome logs nearby devices at boot
 
@@ -103,6 +108,16 @@ esp32:
 esphome:
   name: ${devicename}
   friendly_name: ${upper_devicename}
+  on_boot:
+    # deep sleep latches the wake pin's pulls; nothing else releases them
+    - lambda: gpio_hold_dis((gpio_num_t) atoi(&"${pin_reed}"[4]));
+    - script.execute:
+        id: ride_carry
+        save: false
+  on_shutdown:             # deep sleep, Restart and OTA, but not a power cut
+    - script.execute:
+        id: ride_carry
+        save: true
 
 time:
   - platform: homeassistant
@@ -125,7 +140,32 @@ ble_client:
   - mac_address: ${hrm_mac}
     id: hrm
 
+# Auto Sleep: with no run_duration this never sleeps by itself; the 1 s interval
+# below decides when. Each crank turn moves the reed, so pedaling wakes the board.
+# INVERT_WAKEUP: if the crank stopped with the reed closed, wake when it opens
+# (needs the external 10k pull-up: the chip pulls the pin down in that case).
+deep_sleep:
+  id: sleeper
+  wakeup_pin:
+    number: ${pin_reed}
+    mode: INPUT_PULLUP
+    inverted: true
+    allow_other_uses: true
+  wakeup_pin_mode: INVERT_WAKEUP
+
 switch:
+  # Off by default: leave it off on USB power. While asleep the bike can't be
+  # reached; pedal to wake it, then turn this off before a long OTA session.
+  - platform: template
+    name: "${upper_devicename} Auto Sleep"
+    id: auto_sleep
+    icon: mdi:power-sleep
+    entity_category: config
+    optimistic: true
+    restore_mode: RESTORE_DEFAULT_OFF
+    on_turn_on:
+      - lambda: id(last_activity) = millis();
+
   - platform: restart
     name: "${upper_devicename} Restart"
 
@@ -262,6 +302,14 @@ globals:
     type: float
     restore_value: no
     initial_value: '0'
+  - id: idle_seconds         # since the last pedaling, sleep included
+    type: uint32_t
+    restore_value: no
+    initial_value: '0'
+  - id: last_activity        # millis() of the last pedaling or input
+    type: uint32_t
+    restore_value: no
+    initial_value: '0'
 
 i2c:
   sda: ${pin_sda}
@@ -336,6 +384,7 @@ sensor:
       number: ${pin_reed}
       mode: INPUT_PULLUP
       inverted: true
+      allow_other_uses: true   # also the wake-up pin
     unit_of_measurement: rpm
     icon: mdi:bike
     accuracy_decimals: 0
@@ -447,6 +496,47 @@ text_sensor:
     update_interval: never
 
 script:
+  # Carry the ride across deep sleep and restarts in RTC memory, so neither ends
+  # it. (HA shows a sleeping or restarting bike's last values, so a ride clock
+  # that jumped to 0 would look like Reset Ride.) The memory is random after a
+  # power cut, hence the magic number; the system clock keeps running in sleep.
+  - id: ride_carry
+    parameters:
+      save: bool
+    then:
+      - lambda: |-
+          struct Carry { uint32_t magic; uint32_t seconds; float revs; int64_t pedaled_at; };
+          RTC_NOINIT_ATTR static Carry c;
+          const uint32_t MAGIC = 0xB1CEB1CE;
+          const int64_t now = ::time(nullptr);
+          if (save) {
+            c.pedaled_at = now - id(idle_seconds);
+            c.seconds = id(ride_seconds);
+            c.revs = (id(crank_total).has_state() ? id(crank_total).state : 0) - id(session_start_revs);
+            c.magic = MAGIC;
+            return;
+          }
+          if (c.magic != MAGIC) return;
+          c.magic = 0;
+          const int64_t idle = now - c.pedaled_at;
+          if (idle < 0 || idle >= ${ride_gap_min} * 60) {
+            ESP_LOGI("sleep", "%lld s since the last pedaling: new ride", (long long) idle);
+            return;
+          }
+          id(idle_seconds) = idle;
+          id(ride_seconds) = c.seconds;
+          id(session_start_revs) = -c.revs;     // crank_total restarts at 0
+          ESP_LOGI("sleep", "%lld s since the last pedaling: ride continues at %u s", (long long) idle, (unsigned) c.seconds);
+
+  - id: go_to_sleep
+    then:
+      - logger.log: "Idle: going to sleep, pedal to wake"
+      - lambda: |-
+          id(brake_in1).turn_off();
+          id(brake_in2).turn_off();
+          id(oled).turn_off();
+      - deep_sleep.enter: sleeper
+
   # Fired once per milestone: HA event for automations (TTS, lights, ...) and
   # a 15 s banner on the OLED.
   - id: announce_milestone
@@ -474,6 +564,7 @@ number:
     initial_value: 1
     on_value:
       - lambda: |-
+          id(last_activity) = millis();
           static const float LV[8] = { ${level_volts} };
           int level = (int) lroundf(x); if (level < 1) level = 1; if (level > 8) level = 8;
           id(target_v) = LV[level - 1];
@@ -517,6 +608,8 @@ binary_sensor:
       # C6: a strapping pin, safe here: idles high on a pull-up, only read after boot
       ignore_strapping_warning: true
     name: "${upper_devicename} Button"
+    on_press:
+      - lambda: id(last_activity) = millis();
     on_multi_click:
     - timing:
       - ON for 1.1s to 3s
@@ -542,6 +635,7 @@ binary_sensor:
     name: "${upper_devicename} Back"
     on_press:
       - lambda: |-
+          id(last_activity) = millis();
           int cur = (int) id(resistance_level).state;
           if (cur > 1) id(coast_return_level) = cur;
       - number.set:
@@ -556,6 +650,7 @@ binary_sensor:
       inverted: true
     name: "${upper_devicename} Confirm"
     on_press:
+      - lambda: id(last_activity) = millis();
       - if:
           condition:
             lambda: return id(coast_return_level) > 0;
@@ -585,6 +680,7 @@ button:
     entity_category: config
     on_press:
       - lambda: |-
+          id(last_activity) = millis();
           id(moving) = false;
           id(move_pending) = false;
           id(brake_phase) = 0;
@@ -600,6 +696,7 @@ button:
     entity_category: config
     on_press:
       - lambda: |-
+          id(last_activity) = millis();
           id(moving) = false;
           id(move_pending) = false;
           id(brake_phase) = 0;
@@ -712,11 +809,20 @@ display:
             it.print(127, 63, id(font1), TextAlign::BASELINE_RIGHT, "FAULT");
 
 interval:
-  # Ride clock: count seconds while pedaling.
+  # Ride clock: count seconds while pedaling. Sleep when idle long enough.
   - interval: 1s
     then:
       - lambda: |-
-          if (id(cadence).has_state() && id(cadence).state > 0) id(ride_seconds)++;
+          if (id(cadence).has_state() && id(cadence).state > 0) {
+            id(ride_seconds)++;
+            id(idle_seconds) = 0;
+            id(last_activity) = millis();
+          } else {
+            id(idle_seconds)++;
+          }
+          if (id(moving)) id(last_activity) = millis();
+          if (id(auto_sleep).state && millis() - id(last_activity) >= ${sleep_after_min} * 60000UL)
+            id(go_to_sleep).execute();
 
   # Milestones, by lifetime distance. Names are kept short enough for one OLED
   # line. Add your own: keep the list sorted by distance.

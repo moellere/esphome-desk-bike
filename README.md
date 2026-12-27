@@ -331,6 +331,26 @@ substitution to taste; `use_miles` switches the OLED and milestone text.
   Progress** show what's coming; the OLED's *Goals* page has the same with a
   progress bar.
 
+## Sleeping on battery
+
+For a bike that runs from a battery, with Home Assistant as its main interface.
+Turn on the **Auto Sleep** switch (off by default; leave it off on USB power).
+
+- After `sleep_after_min` (5) minutes without pedaling, a level change or a
+  button press, the screen goes off and the board enters deep sleep.
+- The reed switch wakes it, so pedaling is the only way to reach it: the knob
+  and buttons don't wake it. The turn that wakes it isn't counted.
+- It works wherever the crank stops. If the reed is held closed, the board wakes
+  when it opens, which needs the 10 kΩ pull‑up on `pin_reed`.
+- A break shorter than `ride_gap_min` (15) minutes continues the ride. So does
+  a restart or an OTA update; a power cut resets the bike's own ride clock.
+- Home Assistant shows a sleeping bike's last values, not "unavailable". A level
+  set there while it sleeps is not delivered: start pedaling first.
+- To update the firmware, pedal to wake it and turn Auto Sleep off.
+
+Moving `pin_reed` to another pin? It must be one that can wake the chip
+(GPIO0–7 on the ESP32‑C6).
+
 ## What Home Assistant keeps
 
 `desk_bike_package.yaml` stores the numbers in Home Assistant, so a reboot,
@@ -387,6 +407,7 @@ in this repo's history if you ever want it.)
 | Heart Rate | sensor | From the BLE strap |
 | Button, Back, Confirm | binary | The module's keys, for your own automations |
 | Brake Position, Brake Moving, Brake Motor Fault | diagnostics | Loop state |
+| Auto Sleep | switch | Deep sleep when idle, wake by pedaling |
 | Brake Jog IN1 / IN2 / Stop | buttons | Calibration and manual override |
 
 ## Config layout
