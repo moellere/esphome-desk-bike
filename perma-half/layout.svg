@@ -27,6 +27,7 @@
 <rect x="220.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
 <rect x="250.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
 <rect x="280.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="310.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
 <rect x="340.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
 <rect x="370.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
 <rect x="400.9" y="483.6" width="25.2" height="145.2" rx="6" fill="#f8d49b" stroke="none" stroke-width="1" opacity="1"/>
@@ -1312,6 +1313,11 @@
 <circle cx="983.5" cy="676.2" r="4.8" fill="#222222" stroke="#222" stroke-width="1.2" opacity="1"/>
 <rect x="945.5" y="783.4" width="34.0" height="16.0" rx="4" fill="#fff" stroke="#444" stroke-width="1" opacity="1"/>
 <text x="962.5" y="796.4" font-family="DejaVu Sans" font-size="10" text-anchor="middle" font-weight="bold" fill="#222">V-</text>
+<line x1="323.5" y1="616.2" x2="302.5" y2="779.4" stroke="#444" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+<line x1="323.5" y1="616.2" x2="302.5" y2="779.4" stroke="#e6c34a" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<circle cx="323.5" cy="616.2" r="4.8" fill="#e6c34a" stroke="#222" stroke-width="1.2" opacity="1"/>
+<rect x="285.5" y="783.4" width="34.0" height="16.0" rx="4" fill="#fff" stroke="#444" stroke-width="1" opacity="1"/>
+<text x="302.5" y="796.4" font-family="DejaVu Sans" font-size="10" text-anchor="middle" font-weight="bold" fill="#222">SNS</text>
 <rect x="533.5" y="256.7" width="120.0" height="52.0" rx="2" fill="#2d2d2d" stroke="#000" stroke-width="1.5" opacity="0.88"/>
 <rect x="533.5" y="256.7" width="120.0" height="15.4" rx="0" fill="#a9adb3" stroke="#555" stroke-width="1" opacity="1"/>
 <circle cx="563.5" cy="286.2" r="6.0" fill="#d9d9d9" stroke="#555" stroke-width="1" opacity="1"/>
@@ -1419,52 +1425,55 @@
 <text x="172.0" y="993.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">RJ45 8 brown: reed return</text>
 <text x="70.0" y="1010.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">V+</text>
 <text x="116.0" y="1010.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">BP30</text>
-<text x="172.0" y="1010.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">USB-C breakout VBUS (+5V)</text>
+<text x="172.0" y="1010.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">+5V: USB-C breakout VBUS, or generator boost</text>
 <text x="70.0" y="1027.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">V-</text>
 <text x="116.0" y="1027.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">BN30</text>
-<text x="172.0" y="1027.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">USB-C breakout GND</text>
-<text x="70.0" y="1062.4" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">OLED/EC11 cable (straight 9-way, same order both ends)</text>
-<rect x="66.0" y="1075.4" width="250.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
-<text x="70.0" y="1087.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">CN1 pin</text>
-<text x="126.0" y="1087.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Hole</text>
-<text x="182.0" y="1087.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Module</text>
-<text x="252.0" y="1087.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">ESP</text>
-<text x="70.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1</text>
-<text x="126.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I4</text>
-<text x="182.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">CON</text>
-<text x="252.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP20</text>
-<text x="70.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">2</text>
-<text x="126.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I5</text>
-<text x="182.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SDA</text>
-<text x="252.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP19</text>
-<text x="70.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">3</text>
-<text x="126.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I6</text>
-<text x="182.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SCL</text>
-<text x="252.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP18</text>
-<text x="70.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">4</text>
-<text x="126.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I7</text>
-<text x="182.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">PSH</text>
-<text x="252.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP4</text>
-<text x="70.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">5</text>
-<text x="126.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I8</text>
-<text x="182.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">TRA</text>
-<text x="252.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP14</text>
-<text x="70.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">6</text>
-<text x="126.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I9</text>
-<text x="182.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">TRB</text>
-<text x="252.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP1</text>
-<text x="70.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">7</text>
-<text x="126.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I10</text>
-<text x="182.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">BAK</text>
-<text x="252.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP8</text>
-<text x="70.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">8</text>
-<text x="126.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I11</text>
-<text x="182.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND</text>
-<text x="252.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND</text>
-<text x="70.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">9</text>
-<text x="126.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I12</text>
-<text x="182.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">VCC</text>
-<text x="252.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">3V3</text>
+<text x="172.0" y="1027.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND: USB-C breakout, or generator boost</text>
+<text x="70.0" y="1044.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SNS</text>
+<text x="116.0" y="1044.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A8</text>
+<text x="172.0" y="1044.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">generator board only: battery sense (GP5)</text>
+<text x="70.0" y="1079.4" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">OLED/EC11 cable (straight 9-way, same order both ends)</text>
+<rect x="66.0" y="1092.4" width="250.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
+<text x="70.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">CN1 pin</text>
+<text x="126.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Hole</text>
+<text x="182.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Module</text>
+<text x="252.0" y="1104.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">ESP</text>
+<text x="70.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1</text>
+<text x="126.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I4</text>
+<text x="182.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">CON</text>
+<text x="252.0" y="1121.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP20</text>
+<text x="70.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">2</text>
+<text x="126.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I5</text>
+<text x="182.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SDA</text>
+<text x="252.0" y="1138.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP19</text>
+<text x="70.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">3</text>
+<text x="126.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I6</text>
+<text x="182.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SCL</text>
+<text x="252.0" y="1155.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP18</text>
+<text x="70.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">4</text>
+<text x="126.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I7</text>
+<text x="182.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">PSH</text>
+<text x="252.0" y="1172.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP4</text>
+<text x="70.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">5</text>
+<text x="126.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I8</text>
+<text x="182.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">TRA</text>
+<text x="252.0" y="1189.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP14</text>
+<text x="70.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">6</text>
+<text x="126.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I9</text>
+<text x="182.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">TRB</text>
+<text x="252.0" y="1206.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP1</text>
+<text x="70.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">7</text>
+<text x="126.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I10</text>
+<text x="182.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">BAK</text>
+<text x="252.0" y="1223.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GP8</text>
+<text x="70.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">8</text>
+<text x="126.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I11</text>
+<text x="182.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND</text>
+<text x="252.0" y="1240.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND</text>
+<text x="70.0" y="1257.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">9</text>
+<text x="126.0" y="1257.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I12</text>
+<text x="182.0" y="1257.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">VCC</text>
+<text x="252.0" y="1257.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">3V3</text>
 <text x="520.0" y="832.4" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Jumpers and links</text>
 <rect x="516.0" y="845.4" width="464.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
 <text x="520.0" y="857.4" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">From</text>

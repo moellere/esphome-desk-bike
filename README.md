@@ -27,6 +27,7 @@ takes heart rate from a BLE chest strap instead of the grips.
 | [`desk_bike_package.yaml`](desk_bike_package.yaml) | Home Assistant package: saved level, totals, ride log |
 | [`homeassistant/`](homeassistant/) | Dashboard and milestone map card |
 | [`perma-half/`](perma-half/) | Board layout and [printed enclosure](perma-half/enclosure/README.md) |
+| [`generator/`](generator/) | Pedal-powered supply (design, not built yet) |
 | [`archive/full-size/`](archive/full-size/) | The earlier full-size build |
 
 ## Bill of materials
@@ -303,11 +304,29 @@ Change the level again to clear it.
 
 ## Distance, odometer and milestones
 
-Distance is what a bike with a **27.5 in tire** would cover: 2.194 m per wheel
-turn. A tire size alone doesn't give distance per pedal stroke, so there is
-also a virtual `gear_ratio` (wheel turns per crank turn). The default 2.1 is
-about a 34T x 16T gear: 4.61 m per stroke, 12 mph at 70 rpm. Change either
-substitution to taste; `use_miles` switches the OLED and milestone text.
+Distance is what a **road bike on 700x25C tires** (2.105 m per wheel turn) would
+cover, with one virtual gear per resistance level: a 53T chainring on an 8-speed
+25-22-19-17-15-13-12-11 cassette.
+
+| Level | Wheel turns per pedal turn | Metres per pedal turn | Speed at 60 rpm | At 70 rpm |
+|---|---|---|---|---|
+| 1 | 2.12 | 4.46 | 10.0 mph | 11.6 mph |
+| 2 | 2.41 | 5.07 | 11.3 mph | 13.2 mph |
+| 3 | 2.79 | 5.87 | 13.1 mph | 15.3 mph |
+| 4 | 3.12 | 6.57 | 14.7 mph | 17.1 mph |
+| 5 | 3.53 | 7.43 | 16.6 mph | 19.4 mph |
+| 6 | 4.08 | 8.59 | 19.2 mph | 22.4 mph |
+| 7 | 4.42 | 9.30 | 20.8 mph | 24.3 mph |
+| 8 | 4.82 | 10.15 | 22.7 mph | 26.5 mph |
+
+**Check `pulses_per_rev`.** The reed on this bike closes twice per crank turn,
+hence the default of 2. Count your pedal turns for 30 s, double that, and compare
+with Cadence: if the bike reads half your count, use 1.
+
+Change `gear_ratios` or `wheel_circumference_m` to taste. A change only affects
+new distance: the odometer is kept in metres. (Versions before the gears counted
+reed pulses at 4.608 m each; those are converted once, on the first boot.)
+`use_miles` switches the OLED and milestone text.
 
 - **Ride Distance / Ride Time / Speed** are per session (hold the encoder to
   reset).
@@ -331,6 +350,31 @@ substitution to taste; `use_miles` switches the OLED and milestone text.
   Progress** show what's coming; the OLED's *Goals* page has the same with a
   progress bar.
 
+## Generator (design, not built yet)
+
+[`generator/`](generator/) has a schematic, board layout and parts list for
+running the controller from a NEMA 17 stepper turned by the flywheel.
+
+## Sleeping on battery
+
+For a bike that runs from a battery, with Home Assistant as its main interface.
+Turn on the **Auto Sleep** switch (off by default; leave it off on USB power).
+
+- After `sleep_after_min` (5) minutes without pedaling, a level change or a
+  button press, the screen goes off and the board enters deep sleep.
+- The reed switch wakes it, so pedaling is the only way to reach it: the knob
+  and buttons don't wake it. The turn that wakes it isn't counted.
+- It works wherever the crank stops. If the reed is held closed, the board wakes
+  when it opens, which needs the 10 kΩ pull‑up on `pin_reed`.
+- A break shorter than `ride_gap_min` (15) minutes continues the ride. So does
+  a restart or an OTA update; a power cut resets the bike's own ride clock.
+- Home Assistant shows a sleeping bike's last values, not "unavailable". A level
+  set there while it sleeps is not delivered: start pedaling first.
+- To update the firmware, pedal to wake it and turn Auto Sleep off.
+
+Moving `pin_reed` to another pin? It must be one that can wake the chip
+(GPIO0–7 on the ESP32‑C6).
+
 ## What Home Assistant keeps
 
 `desk_bike_package.yaml` stores the numbers in Home Assistant, so a reboot,
@@ -347,7 +391,8 @@ extra.
 | Distance Today / This Week / Month / Year | Utility meters on Total Distance |
 
 A ride ends after 15 minutes without pedaling, or at once on Reset Ride. Rides
-under a minute aren't logged. The OLED still shows the bike's own ride clock,
+under a minute aren't logged. Restarting Home Assistant mid‑ride keeps the totals
+and the ride, but the day/week/month/year meters miss what is ridden while it restarts. The OLED still shows the bike's own ride clock,
 which restarts at 0:00 with the bike.
 
 ### Dashboard
@@ -387,6 +432,7 @@ in this repo's history if you ever want it.)
 | Heart Rate | sensor | From the BLE strap |
 | Button, Back, Confirm | binary | The module's keys, for your own automations |
 | Brake Position, Brake Moving, Brake Motor Fault | diagnostics | Loop state |
+| Auto Sleep | switch | Deep sleep when idle, wake by pedaling |
 | Brake Jog IN1 / IN2 / Stop | buttons | Calibration and manual override |
 
 ## Config layout

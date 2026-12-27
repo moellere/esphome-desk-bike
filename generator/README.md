@@ -1,0 +1,57 @@
+# Pedal-powered supply
+
+**Design only: simulated and netlist-checked, not built yet.**
+
+A NEMA 17 stepper turned by the flywheel charges one 18650 cell, and the cell
+runs the controller. Use it with the firmware's **Auto Sleep** switch.
+
+![Schematic](generator-schematic.png)
+
+![Board layout](generator-layout.png)
+
+It is a second half-size Perma-Proto beside the controller board, because the
+free columns there are crossed by the rail jumpers and this side carries up to
+about 24 V. The controller board needs only three wires: 5 V to BP30 and GND to
+BN30, in place of the USB-C breakout, and battery sense to A8 (GP5). The
+firmware doesn't read battery sense yet.
+
+## How it works
+
+- **D1-D8** rectify the two motor coils.
+- **D9 and C1** feed the CN3791 charger. Set it for a 6 V panel and 1 A.
+- **Crowbar (Z1, R1, R2, C2, Q1).** With no load, for instance once the cell is
+  full, the voltage rises with speed and the charger's limit is 28 V. At about
+  23 V Q1 shorts the generator until you stop pedaling. The coils limit the
+  current to about 1.7 A, inside the motor's 2 A rating. Q1 then dissipates about
+  2.4 W, so give it a clip-on heatsink; its tab is live.
+- **Boost.** Use one with a low idle current (TPS61023 type). Power-bank boards
+  switch off at the controller's sleep current.
+
+## Choosing the drive wheel
+
+Simulated for a 17HS19-2004S1 (0.59 Nm, 2 A, 3 mH; 1.4 ohm assumed) with
+silicon-diode drops:
+
+| Motor speed | Open-circuit voltage | Power into the charger, held at 6 V |
+|---|---|---|
+| 400 rpm | 7 V | 0.2 W |
+| 500 rpm | 9 V | 1.8 W |
+| 600 rpm | 11 V | 3.6 W |
+| 800 rpm | 16 V | 6.9 W |
+| 1000 rpm | 20 V | 8.3 W |
+| 1300 rpm | 27 V: the crowbar trips if unloaded | 9.3 W |
+
+The controller needs roughly 0.6 W, so aim for **600 rpm at an easy cadence and
+no more than about 1000 rpm at your fastest**. Measure the flywheel's rpm and its
+diameter where the wheel will touch, then:
+
+    wheel diameter = flywheel diameter x flywheel rpm / motor rpm
+
+A bigger wheel turns the motor more slowly. If the wheel comes out impractically
+large, run it on a smaller radius of the flywheel. Check the open-circuit voltage
+with a meter before connecting the charger.
+
+## Rebuilding the drawings
+
+    uv run --with cairosvg python generator/draw_generator.py
+    uv run --with schemdraw --with cairosvg python generator/draw_schematic.py

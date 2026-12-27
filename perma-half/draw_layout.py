@@ -44,7 +44,7 @@ STRIPS = {
     (19, "T"): ("OUT", "MOTOR B"),
     (23, "T"): ("GATE", "gate B"), (24, "T"): ("OUT", "MOTOR B"), (25, "T"): ("+5V", "+5V"),
     (4, "B"): ("GPIO", "GP1 TRB"), (5, "B"): ("GPIO", "GP2 IN1"), (6, "B"): ("GPIO", "GP3 IN2"), (7, "B"): ("GPIO", "GP4 PSH"),
-    (9, "B"): ("GPIO", "GP6 pot"), (10, "B"): ("GPIO", "GP7 reed"),
+    (8, "B"): ("GPIO", "GP5 battery"), (9, "B"): ("GPIO", "GP6 pot"), (10, "B"): ("GPIO", "GP7 reed"),
     (11, "B"): ("3V3", "3V3"),
     (13, "B"): ("GPIO", "IN1"), (14, "B"): ("GND", "GND"), (15, "B"): ("BASE", "base A"),
     (16, "B"): ("GATE", "gate A"), (17, "B"): ("OUT", "MOTOR A"), (18, "B"): ("GND", "GND"),
@@ -114,8 +114,9 @@ EXTERNAL = [
     ("RJ6", "BN26", ("#2e9e44", "#2e9e44"), "RJ45 6 green: chassis GND"),
     ("RJ7", "A10", ("#ffffff", "#8b5a2b"), "RJ45 7 white/brown: reed switch"),
     ("RJ8", "BN10", ("#8b5a2b", "#8b5a2b"), "RJ45 8 brown: reed return"),
-    ("V+", "BP30", ("#d63a2b", "#d63a2b"), "USB-C breakout VBUS (+5V)"),
-    ("V-", "BN30", ("#222222", "#222222"), "USB-C breakout GND"),
+    ("V+", "BP30", ("#d63a2b", "#d63a2b"), "+5V: USB-C breakout VBUS, or generator boost"),
+    ("V-", "BN30", ("#222222", "#222222"), "GND: USB-C breakout, or generator boost"),
+    ("SNS", "A8", ("#e6c34a", "#e6c34a"), "generator board only: battery sense (GP5)"),
 ]
 
 # ESP32-C6 Super Mini, USB-C toward column 1. Seen from above with USB at the
@@ -376,7 +377,7 @@ def draw_external(s):
         x, y = hole(h)
         top = h[0] in "JIHGF" or h.startswith("T")
         ey = Y0 - 0.9 * P if top else Y0 + BOARD_H + 0.9 * P
-        ex = x + {"V+": 0.7 * P, "V-": -0.7 * P}.get(tag, 0.0)
+        ex = x + {"V+": 0.7 * P, "V-": -0.7 * P, "SNS": -0.7 * P}.get(tag, 0.0)
         s.line(x, y, ex, ey, stroke="#444", width=7, opacity=0.9)
         s.line(x, y, ex, ey, stroke=base, width=5)
         if stripe != base:
