@@ -27,6 +27,7 @@ takes heart rate from a BLE chest strap instead of the grips.
 | [`desk_bike_package.yaml`](desk_bike_package.yaml) | Home Assistant package: saved level, totals, ride log |
 | [`homeassistant/`](homeassistant/) | Dashboard and milestone map card |
 | [`perma-half/`](perma-half/) | Board layout and [printed enclosure](perma-half/enclosure/README.md) |
+| [`generator/`](generator/) | Pedal-powered supply (design, not built yet) |
 | [`archive/full-size/`](archive/full-size/) | The earlier full-size build |
 
 ## Bill of materials
@@ -303,11 +304,25 @@ Change the level again to clear it.
 
 ## Distance, odometer and milestones
 
-Distance is what a bike with a **27.5 in tire** would cover: 2.194 m per wheel
-turn. A tire size alone doesn't give distance per pedal stroke, so there is
-also a virtual `gear_ratio` (wheel turns per crank turn). The default 2.1 is
-about a 34T x 16T gear: 4.61 m per stroke, 12 mph at 70 rpm. Change either
-substitution to taste; `use_miles` switches the OLED and milestone text.
+Distance is what a **road bike on 700x25C tires** (2.105 m per wheel turn) would
+cover, with one virtual gear per resistance level: a 50T chainring on an 8-speed
+28-25-22-19-17-15-13-11 cassette.
+
+| Level | Wheel turns per pedal turn | Metres per pedal turn | Speed at 70 rpm | At 100 rpm |
+|---|---|---|---|---|
+| 1 | 1.79 | 3.77 | 9.8 mph | 14.0 mph |
+| 2 | 2.00 | 4.21 | 11.0 mph | 15.7 mph |
+| 3 | 2.27 | 4.78 | 12.5 mph | 17.8 mph |
+| 4 | 2.63 | 5.54 | 14.4 mph | 20.6 mph |
+| 5 | 2.94 | 6.19 | 16.2 mph | 23.1 mph |
+| 6 | 3.33 | 7.01 | 18.3 mph | 26.1 mph |
+| 7 | 3.85 | 8.10 | 21.2 mph | 30.2 mph |
+| 8 | 4.55 | 9.58 | 25.0 mph | 35.7 mph |
+
+Change `gear_ratios` or `wheel_circumference_m` to taste. A change only affects
+new distance: the odometer is kept in metres. (Versions before the gears counted
+crank turns at 4.608 m each; those are converted once, on the first boot.)
+`use_miles` switches the OLED and milestone text.
 
 - **Ride Distance / Ride Time / Speed** are per session (hold the encoder to
   reset).
@@ -330,6 +345,11 @@ substitution to taste; `use_miles` switches the OLED and milestone text.
   `odometer_km`) for automations. **Next Milestone** and **Milestone
   Progress** show what's coming; the OLED's *Goals* page has the same with a
   progress bar.
+
+## Generator (design, not built yet)
+
+[`generator/`](generator/) has a schematic, board layout and parts list for
+running the controller from a NEMA 17 stepper turned by the flywheel.
 
 ## Sleeping on battery
 
@@ -367,7 +387,8 @@ extra.
 | Distance Today / This Week / Month / Year | Utility meters on Total Distance |
 
 A ride ends after 15 minutes without pedaling, or at once on Reset Ride. Rides
-under a minute aren't logged. The OLED still shows the bike's own ride clock,
+under a minute aren't logged. Restarting Home Assistant mid‑ride keeps the totals
+and the ride, but the day/week/month/year meters miss what is ridden while it restarts. The OLED still shows the bike's own ride clock,
 which restarts at 0:00 with the bike.
 
 ### Dashboard

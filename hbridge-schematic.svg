@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
 <rect width="1400" height="880" fill="white"/>
 <text x="700.0" y="38" font-size="20" text-anchor="middle" font-weight="bold" fill="#1a1a1a" font-family="Helvetica, Arial, sans-serif">Desk Bike brake motor H-bridge — two IRF4905 / IRFZ44N half-bridges with 2N3904 gate drivers (5 V)</text>
-<text x="700.0" y="60" font-size="13" text-anchor="middle" font-weight="normal" fill="#555" font-family="Helvetica, Arial, sans-serif">Designators match proform-xp185/wirestudio/bom.csv and desk-bike.skidl.py</text>
+<text x="700.0" y="60" font-size="13" text-anchor="middle" font-weight="normal" fill="#555" font-family="Helvetica, Arial, sans-serif">Designators match archive/full-size/wirestudio/bom.csv and desk-bike.skidl.py</text>
 <line x1="40" y1="90" x2="1360" y2="90" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
 <text x="40" y="80" font-size="14" text-anchor="start" font-weight="bold" fill="#1a1a1a" font-family="Helvetica, Arial, sans-serif">+5 V motor rail (USB-C)</text>
 <line x1="40" y1="800" x2="1360" y2="800" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
