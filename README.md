@@ -305,19 +305,19 @@ Change the level again to clear it.
 ## Distance, odometer and milestones
 
 Distance is what a **road bike on 700x25C tires** (2.105 m per wheel turn) would
-cover, with one virtual gear per resistance level: a 50T chainring on an 8-speed
-28-25-22-19-17-15-13-11 cassette.
+cover, with one virtual gear per resistance level: a 53T chainring on an 8-speed
+25-22-19-17-15-13-12-11 cassette.
 
-| Level | Wheel turns per pedal turn | Metres per pedal turn | Speed at 70 rpm | At 100 rpm |
+| Level | Wheel turns per pedal turn | Metres per pedal turn | Speed at 60 rpm | At 70 rpm |
 |---|---|---|---|---|
-| 1 | 1.79 | 3.77 | 9.8 mph | 14.0 mph |
-| 2 | 2.00 | 4.21 | 11.0 mph | 15.7 mph |
-| 3 | 2.27 | 4.78 | 12.5 mph | 17.8 mph |
-| 4 | 2.63 | 5.54 | 14.4 mph | 20.6 mph |
-| 5 | 2.94 | 6.19 | 16.2 mph | 23.1 mph |
-| 6 | 3.33 | 7.01 | 18.3 mph | 26.1 mph |
-| 7 | 3.85 | 8.10 | 21.2 mph | 30.2 mph |
-| 8 | 4.55 | 9.58 | 25.0 mph | 35.7 mph |
+| 1 | 2.12 | 4.46 | 10.0 mph | 11.6 mph |
+| 2 | 2.41 | 5.07 | 11.3 mph | 13.2 mph |
+| 3 | 2.79 | 5.87 | 13.1 mph | 15.3 mph |
+| 4 | 3.12 | 6.57 | 14.7 mph | 17.1 mph |
+| 5 | 3.53 | 7.43 | 16.6 mph | 19.4 mph |
+| 6 | 4.08 | 8.59 | 19.2 mph | 22.4 mph |
+| 7 | 4.42 | 9.30 | 20.8 mph | 24.3 mph |
+| 8 | 4.82 | 10.15 | 22.7 mph | 26.5 mph |
 
 **Check `pulses_per_rev`.** The reed on this bike closes twice per crank turn,
 hence the default of 2. Count your pedal turns for 30 s, double that, and compare

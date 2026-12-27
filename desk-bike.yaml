@@ -90,10 +90,10 @@ substitutions:
   pulses_per_rev: "2"         # reed pulses per crank turn. Check it: count your pedal
                               # turns for 30 s, double that, compare with Cadence
   wheel_circumference_m: "2.105"  # virtual road wheel, 700x25C
-  # Virtual gears, one per resistance level: wheel turns per crank turn. A 50T
-  # chainring on an 8-speed 28-25-22-19-17-15-13-11 cassette. At 70 rpm that is
-  # 9.8 mph in level 1, 14 in level 4 and 25 in level 8.
-  gear_ratios: "1.79, 2.00, 2.27, 2.63, 2.94, 3.33, 3.85, 4.55"
+  # Virtual gears, one per resistance level: wheel turns per crank turn. A 53T
+  # chainring on an 8-speed 25-22-19-17-15-13-12-11 cassette. At 70 rpm that is
+  # 11.6 mph in level 1, 17 in level 4 and 26 in level 8.
+  gear_ratios: "2.12, 2.41, 2.79, 3.12, 3.53, 4.08, 4.42, 4.82"
   use_miles: "true"           # OLED and milestone text; HA converts the sensors itself
 
   # --- battery sleep (only while the Auto Sleep switch is on) ----------------
@@ -200,7 +200,7 @@ globals:
   - id: m_per_rev            # metres per crank turn in the current gear (set with the level)
     type: float
     restore_value: no
-    initial_value: '${wheel_circumference_m}f * 1.79f'
+    initial_value: '${wheel_circumference_m}f * 2.12f'
   - id: odometer_m           # lifetime metres; survives reboot. -1 = not set yet
     type: double
     restore_value: yes
