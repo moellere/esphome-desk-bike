@@ -1193,11 +1193,11 @@
 <text x="1106.7" y="224.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">their order doesn't matter.</text>
 <text x="1106.7" y="242.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333"></text>
 <text x="1106.7" y="260.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">T3: to the CN3791 charger's solar</text>
-<text x="1106.7" y="278.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">input. Set it for a 6 V panel and</text>
-<text x="1106.7" y="296.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">1 A charge current.</text>
-<text x="1106.7" y="314.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333"></text>
-<text x="1106.7" y="332.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">Charger BAT+/BAT-: to the protected</text>
-<text x="1106.7" y="350.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">18650, with a 3 A fuse at its +.</text>
+<text x="1106.7" y="278.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">input, 6 V version.</text>
+<text x="1106.7" y="296.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333"></text>
+<text x="1106.7" y="314.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">Charger BAT+/BAT-: to the 18650</text>
+<text x="1106.7" y="332.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">through a 1S protection board, with</text>
+<text x="1106.7" y="350.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">a 3 A fuse at its +.</text>
 <text x="1106.7" y="368.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333"></text>
 <text x="1106.7" y="386.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">After the fuse: to the 5 V boost's</text>
 <text x="1106.7" y="404.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">VIN, and to A20 here.</text>
@@ -1337,7 +1337,7 @@
 <text x="1030.0" y="1112.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">D9</text>
 <text x="1066.0" y="1112.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">SB260</text>
 <text x="1156.0" y="1112.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">J20 TP20</text>
-<text x="1256.0" y="1112.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">band toward row J: keeps C1 out of the crowbar</text>
+<text x="1256.0" y="1112.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">or SR560. Band toward row J: keeps C1 out of the crowbar</text>
 <text x="1030.0" y="1128.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">C1</text>
 <text x="1066.0" y="1128.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">470uF 35V</text>
 <text x="1156.0" y="1128.4" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#222">G20 G22</text>

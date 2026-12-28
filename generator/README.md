@@ -18,7 +18,13 @@ firmware doesn't read battery sense yet.
 ## How it works
 
 - **D1-D8** rectify the two motor coils.
-- **D9 and C1** feed the CN3791 charger. Set it for a 6 V panel and 1 A.
+- **D9 and C1** feed the CN3791 charger, the 6 V panel version. The common blue
+  45 x 20 mm board has an R050 sense resistor, about 2.4 A. D9 must then be a 2 A
+  part or larger (SB260, SR560), not a 1N5819. For 1 A, fit a 0.12 ohm 1 W 2512.
+- **Battery.** One genuine 3000 mAh 18650 rated for at least 2.5 A charging
+  (Samsung 30Q), behind a 1S lithium-ion protection board (4.2 V, 5 A or more).
+  The boost would otherwise drain the cell far too low. Avoid cells labelled
+  above about 4000 mAh: no 18650 holds that much.
 - **Crowbar (Z1, R1, R2, C2, Q1).** With no load, for instance once the cell is
   full, the voltage rises with speed and the charger's limit is 28 V. At about
   23 V Q1 shorts the generator until you stop pedaling. The coils limit the
