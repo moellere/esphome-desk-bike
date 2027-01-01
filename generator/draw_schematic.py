@@ -27,7 +27,7 @@ with schemdraw.Drawing(show=False) as d:
     e.Line().at((12.0, 1.6)).to((q.gate.x, 1.6)); e.Line().at((q.gate.x, 1.6)).to(q.gate)
     e.Dot().at((13.0, TOP)); e.Dot().at((13.0, BOT))
     e.Label().at((14.2, 6.6)).label("up to 17 V")
-    e.Schottky().at((15.0, TOP)).to((17.4, TOP)).label("D9 SB260", loc="bottom")
+    e.Schottky().at((15.0, TOP)).to((17.4, TOP)).label("D9 SR240", loc="bottom")
     e.Line().at((17.4, TOP)).to((20.4, TOP)); e.Dot().at((17.8, TOP))
     e.Capacitor(polar=True).at((17.8, TOP)).to((17.8, BOT)).label("C1\n470u 35V", loc="bottom"); e.Dot().at((17.8, BOT))
 

@@ -52,14 +52,14 @@ PARTS = [
     ("Q1", "TYN612", {"K": "J10", "A": "J11", "G": "J12"}, "scr",
      "metal tab toward the right edge; tab is live (VG)"),
     ("R2", "1k", {"1": "H10", "2": "H12"}, "up:H12", "gate to cathode, body over H12"),
-    ("C2", "100nF", {"1": "G10", "2": "G12"}, "cap", "gate noise filter"),
+    ("C2", "100nF", {"1": "G10", "2": "G12"}, "cap", "ceramic, gate noise filter"),
     ("R1", "100R", {"1": "I12", "2": "I14"}, "up:I14", "zener to gate, body over I14"),
     ("Z1", "1N4744A", {"K": "E14", "A": "F14"}, "flat", "15 V 1 W zener, flat, band toward E"),
-    ("D9", "SR560", {"A": "C14", "K": "D12"}, "big:C14", "or SB260. Upright over C14, band up; sleeve the long lead"),
+    ("D9", "SR240", {"A": "C14", "K": "D12"}, "big:C14", "2 A 40 V. Upright over C14, band up; sleeve the long lead"),
     ("C1", "220uF 35V", {"+": "B12", "-": "B10"}, "elco", "8 mm can. + in B12, stripe (-) in B10"),
     ("R3", "220k", {"1": "G15", "2": "E15"}, "flat", "battery sense, upper; flat"),
     ("R4", "220k", {"1": "A15", "2": "A17"}, "up:A17", "battery sense, lower; body over A17"),
-    ("C3", "100nF", {"1": "B15", "2": "B17"}, "cap", "battery sense filter"),
+    ("C3", "100nF", {"1": "B15", "2": "B17"}, "cap", "ceramic, battery sense filter"),
 ]
 WIRES = [("E3", "F3", "VG across the channel"), ("I3", "I11", "VG to Q1's middle leg"),
          ("F11", "D14", "VG to D9 and Z1"), ("D9", "G9", "GND across the channel"),
@@ -82,7 +82,7 @@ def body(ref, pins, kind):
         x, y = pos(kind[3:])
         return ("c", x, y, 0.53 if ref[0] == "D" else 0.46)
     if kind.startswith("big"):
-        return ("c", *pos(kind[4:]), 1.05)
+        return ("c", *pos(kind[4:]), 0.75)
     if kind == "elco":
         return ("c", cx, cy, 1.58)
     if kind == "cap":
@@ -269,7 +269,7 @@ def main():
                  "T1 and T2: a coil's two wires go in the same terminal; their order doesn't matter.",
                  "Mount with the two M3 holes on the centre line. Q1 needs a clip-on heatsink on",
                  "its outer face, over the board edge, touching nothing: it is live.",
-                 "SR560 leads may be too thick for the holes: solder 22 AWG wire to them."):
+                 "C2 and C3 are ceramic, 50 V, 5 mm lead spacing; either way round."):
         y += 18
         T(tx, y, line, size=12, fill="#333")
     out = HERE / "generator-quarter.svg"

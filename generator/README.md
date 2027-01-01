@@ -29,7 +29,6 @@ power rails). Build either one.
 - Four of the rectifier diodes, D9, R1, R2 and R4 stand upright.
 - C1 is 220 uF instead of 470 uF so that an 8 mm can fits. The charger board has
   its own input capacitor.
-- SR560 leads may be too thick for the holes. Solder short 22 AWG wires to them.
 - The charger, battery protection, fuse and boost boards stay off this board.
 
 ## How it works
@@ -37,7 +36,8 @@ power rails). Build either one.
 - **D1-D8** rectify the two motor coils.
 - **D9 and C1** feed the CN3791 charger, the 6 V panel version. The common blue
   45 x 20 mm board has an R050 sense resistor, about 2.4 A. D9 must then be a 2 A
-  part or larger (SB260, SR560), not a 1N5819. For 1 A, fit a 0.12 ohm 1 W 2512.
+  part or larger (SR240, or SB260/SR560), not a 1N5819. A DO-27 part such as the SR560
+  may need 22 AWG wire tails to fit the holes. For 1 A, fit a 0.12 ohm 1 W 2512.
 - **Battery.** One genuine 3000 mAh 18650 rated for at least 2.5 A charging
   (Samsung 30Q), behind a 1S lithium-ion protection board (4.2 V, 5 A or more).
   The boost would otherwise drain the cell far too low. Avoid cells labelled

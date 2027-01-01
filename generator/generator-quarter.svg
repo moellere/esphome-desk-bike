@@ -519,10 +519,10 @@
 <circle cx="481.7" cy="810.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
 <text x="412.7" y="815.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">Z1</text>
 <line x1="251.7" y1="810.0" x2="297.7" y2="718.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<circle cx="251.7" cy="810.0" r="48.3" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="251.7" cy="810.0" r="34.5" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
 <circle cx="297.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
 <text x="251.7" y="809.0" font-family="DejaVu Sans" font-size="14" text-anchor="middle" font-weight="bold" fill="#fff">D9</text>
-<text x="251.7" y="825.0" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#fff">SR560</text>
+<text x="251.7" y="825.0" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#fff">SR240</text>
 <circle cx="205.7" cy="672.0" r="72.7" fill="#20304a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
 <circle cx="205.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
 <text x="190.1" y="723.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">+</text>
@@ -621,7 +621,7 @@
 <text x="850.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C2</text>
 <text x="884.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">100nF</text>
 <text x="960.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">G10  G12</text>
-<text x="1080.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">gate noise filter</text>
+<text x="1080.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">ceramic, gate noise filter</text>
 <text x="850.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">R1</text>
 <text x="884.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">100R</text>
 <text x="960.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I12  I14</text>
@@ -631,9 +631,9 @@
 <text x="960.0" y="410.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K E14  A F14</text>
 <text x="1080.0" y="410.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">15 V 1 W zener, flat, band toward E</text>
 <text x="850.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D9</text>
-<text x="884.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SR560</text>
+<text x="884.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SR240</text>
 <text x="960.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A C14  K D12</text>
-<text x="1080.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">or SB260. Upright over C14, band up; sleeve the long lead</text>
+<text x="1080.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">2 A 40 V. Upright over C14, band up; sleeve the long lead</text>
 <text x="850.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C1</text>
 <text x="884.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">220uF 35V</text>
 <text x="960.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">+ B12  - B10</text>
@@ -649,7 +649,7 @@
 <text x="850.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C3</text>
 <text x="884.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">100nF</text>
 <text x="960.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">B15  B17</text>
-<text x="1080.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">battery sense filter</text>
+<text x="1080.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">ceramic, battery sense filter</text>
 <text x="850.0" y="536.0" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Wires on the solder side (22 AWG, insulated)</text>
 <rect x="846.0" y="549.0" width="568.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
 <text x="850.0" y="561.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">From</text>
@@ -699,5 +699,5 @@
 <text x="850.0" y="909.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">T1 and T2: a coil's two wires go in the same terminal; their order doesn't matter.</text>
 <text x="850.0" y="927.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">Mount with the two M3 holes on the centre line. Q1 needs a clip-on heatsink on</text>
 <text x="850.0" y="945.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">its outer face, over the board edge, touching nothing: it is live.</text>
-<text x="850.0" y="963.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">SR560 leads may be too thick for the holes: solder 22 AWG wire to them.</text>
+<text x="850.0" y="963.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">C2 and C3 are ceramic, 50 V, 5 mm lead spacing; either way round.</text>
 </svg>

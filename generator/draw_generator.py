@@ -38,14 +38,14 @@ PARTS += [
     ("Q1", "scr", "TYN612", ["H13", "H14", "H15"], "K A G, clip-on heatsink; its tab is live (VG)"),
     ("R1", "res", "100R", ["G15", "G17"], "zener to gate"),
     ("R2", "res", "1k", ["F13", "F15"], "gate to cathode"),
-    ("C2", "cap", "100nF", ["J13", "J15"], "gate noise filter"),
+    ("C2", "cap", "100nF", ["J13", "J15"], "ceramic, gate noise filter"),
     ("Z1", "diode", "1N4744A", ["TP17", "J17"], "15 V 1 W zener, band toward the TP rail"),
-    ("D9", "diode", "SB260", ["J20", "TP20"], "or SR560. Band toward row J: keeps C1 out of the crowbar"),
+    ("D9", "diode", "SR240", ["J20", "TP20"], "2 A 40 V. Band toward row J: keeps C1 out of the crowbar"),
     ("C1", "elco", "470uF 35V", ["G20", "G22"], "+ in G20, stripe (-) in G22"),
     ("T3", "term", "charger", ["G25", "G27"], "2-way screw terminal: G25 = IN+, G27 = IN-"),
     ("R3", "res", "220k", ["C20", "C22"], "battery sense, upper"),
     ("R4", "res", "220k", ["D22", "D24"], "battery sense, lower"),
-    ("C3", "cap", "100nF", ["E22", "E24"], "battery sense filter"),
+    ("C3", "cap", "100nF", ["E22", "E24"], "ceramic, battery sense filter"),
 ]
 WIRES = [(f"E{c}", f"F{c}", "under", "motor node across the channel", True) for c in AC] + [
     ("TN1", "BN1", "top", "GND: top rail to bottom rail", True),
