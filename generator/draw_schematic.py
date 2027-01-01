@@ -18,7 +18,7 @@ with schemdraw.Drawing(show=False) as d:
     e.Label().at((-0.8, 7.0)).label("NEMA 17 stepper, turned by the flywheel. D1-D8: 1N5819", halign="left")
     e.Line().at((0, TOP)).to((16.0, TOP)); e.Line().at((0, BOT)).to((33.7, BOT))
     # crowbar
-    e.Zener().at((9.5, 3.6)).to((9.5, TOP)).label("Z1\n22 V", loc="top"); e.Dot().at((9.5, TOP))
+    e.Zener().at((9.5, 3.6)).to((9.5, TOP)).label("Z1\n15 V", loc="top"); e.Dot().at((9.5, TOP))
     e.Resistor().at((9.5, 3.6)).to((9.5, 1.6)).label("R1 100", loc="top")
     e.Line().at((9.5, 1.6)).to((12.0, 1.6)); e.Dot().at((9.5, 1.6)); e.Dot().at((11.0, 1.6))
     e.Resistor().at((9.5, 1.6)).to((9.5, BOT)).label("R2 1k", loc="top"); e.Dot().at((9.5, BOT))
@@ -26,7 +26,7 @@ with schemdraw.Drawing(show=False) as d:
     q = e.SCR().at((13.0, TOP)).to((13.0, BOT)).label("Q1 SCR\nTYN612", loc="bottom", ofst=0.5)
     e.Line().at((12.0, 1.6)).to((q.gate.x, 1.6)); e.Line().at((q.gate.x, 1.6)).to(q.gate)
     e.Dot().at((13.0, TOP)); e.Dot().at((13.0, BOT))
-    e.Label().at((14.2, 6.6)).label("up to 24 V")
+    e.Label().at((14.2, 6.6)).label("up to 17 V")
     e.Schottky().at((15.0, TOP)).to((17.4, TOP)).label("D9 SB260", loc="bottom")
     e.Line().at((17.4, TOP)).to((20.4, TOP)); e.Dot().at((17.8, TOP))
     e.Capacitor(polar=True).at((17.8, TOP)).to((17.8, BOT)).label("C1\n470u 35V", loc="bottom"); e.Dot().at((17.8, BOT))
