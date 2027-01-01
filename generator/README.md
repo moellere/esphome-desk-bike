@@ -5,6 +5,8 @@
 A NEMA 17 stepper turned by the flywheel charges one 18650 cell, and the cell
 runs the controller. Use it with the firmware's **Auto Sleep** switch.
 
+![Board-to-board wiring](generator-wiring.png)
+
 ![Schematic](generator-schematic.png)
 
 ![Board layout](generator-layout.png)
@@ -76,4 +78,5 @@ with a meter before connecting the charger.
 
     uv run --with cairosvg python generator/draw_generator.py
     uv run --with cairosvg python generator/draw_quarter.py
+    uv run --with cairosvg python generator/draw_wiring.py
     uv run --with schemdraw --with cairosvg python generator/draw_schematic.py
