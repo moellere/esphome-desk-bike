@@ -1,0 +1,703 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1110" viewBox="0 0 1500 1110">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="70.0" y="40.0" font-family="DejaVu Sans" font-size="22" text-anchor="start" font-weight="bold" fill="#222">Desk-bike generator board, ElectroCookie quarter-size</text>
+<text x="70.0" y="64.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#444">Top view, component side, letters A-J across and rows 1-17 down, as printed on the board. Each row is two 5-hole strips, A-E and F-J.</text>
+<text x="70.0" y="82.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="bold" fill="#a02010">Dashed purple = insulated wire on the solder side. Red strips carry the raw generator voltage, up to about 24 V.</text>
+<rect x="72.3" y="122.3" width="690.0" height="920.0" rx="18" fill="#eaf1f8" stroke="#24507a" stroke-width="2" opacity="1"/>
+<rect x="140.4" y="284.7" width="222.6" height="38.6" rx="8" fill="#f4b6b0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="284.7" width="222.6" height="38.6" rx="8" fill="#f4b6b0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="560.7" width="222.6" height="38.6" rx="8" fill="#b7c9ea" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="560.7" width="222.6" height="38.6" rx="8" fill="#b7c9ea" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="376.7" width="222.6" height="38.6" rx="8" fill="#d8c3ea" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="468.7" width="222.6" height="38.6" rx="8" fill="#d8c3ea" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="376.7" width="222.6" height="38.6" rx="8" fill="#bfe3bf" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="468.7" width="222.6" height="38.6" rx="8" fill="#bfe3bf" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="606.7" width="222.6" height="38.6" rx="8" fill="#b7c9ea" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="652.7" width="222.6" height="38.6" rx="8" fill="#f4b6b0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="698.7" width="222.6" height="38.6" rx="8" fill="#f3eda0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="790.7" width="222.6" height="38.6" rx="8" fill="#e6e0c8" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="462.4" y="836.7" width="222.6" height="38.6" rx="8" fill="#f6cfe0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="606.7" width="222.6" height="38.6" rx="8" fill="#b7c9ea" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="698.7" width="222.6" height="38.6" rx="8" fill="#f8d49b" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="790.7" width="222.6" height="38.6" rx="8" fill="#f4b6b0" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="836.7" width="222.6" height="38.6" rx="8" fill="#fff2a8" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="140.4" y="928.7" width="222.6" height="38.6" rx="8" fill="#b7c9ea" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="212.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="212.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="216.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">1</text>
+<text x="771.5" y="216.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">1</text>
+<circle cx="159.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="258.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="258.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="262.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">2</text>
+<text x="771.5" y="262.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">2</text>
+<circle cx="159.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="304.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="304.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="308.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">3</text>
+<text x="771.5" y="308.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">3</text>
+<circle cx="159.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="350.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="350.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="354.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">4</text>
+<text x="771.5" y="354.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">4</text>
+<circle cx="159.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="396.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="396.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="400.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">5</text>
+<text x="771.5" y="400.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">5</text>
+<circle cx="159.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="442.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="442.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="446.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">6</text>
+<text x="771.5" y="446.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">6</text>
+<circle cx="159.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="488.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="488.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="492.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">7</text>
+<text x="771.5" y="492.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">7</text>
+<circle cx="159.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="534.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="534.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="538.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">8</text>
+<text x="771.5" y="538.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">8</text>
+<circle cx="159.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="580.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="580.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="584.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">9</text>
+<text x="771.5" y="584.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">9</text>
+<circle cx="159.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="626.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="626.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="630.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">10</text>
+<text x="771.5" y="630.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">10</text>
+<circle cx="159.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="672.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="672.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="676.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">11</text>
+<text x="771.5" y="676.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">11</text>
+<circle cx="159.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="718.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="718.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="722.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">12</text>
+<text x="771.5" y="722.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">12</text>
+<circle cx="159.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="764.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="764.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="768.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">13</text>
+<text x="771.5" y="768.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">13</text>
+<circle cx="159.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="810.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="810.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="814.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">14</text>
+<text x="771.5" y="814.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">14</text>
+<circle cx="159.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="856.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="856.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="860.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">15</text>
+<circle cx="159.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="902.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="902.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="906.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">16</text>
+<text x="771.5" y="906.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">16</text>
+<circle cx="159.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="159.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="205.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="251.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="573.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="619.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="948.0" r="9.2" fill="#c9a227" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="948.0" r="4.6" fill="#4a3a10" stroke="none" stroke-width="1" opacity="1"/>
+<text x="56.2" y="952.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">17</text>
+<text x="771.5" y="952.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">17</text>
+<text x="159.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">A</text>
+<text x="159.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">A</text>
+<text x="205.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">B</text>
+<text x="205.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">B</text>
+<text x="251.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">C</text>
+<text x="251.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">C</text>
+<text x="297.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">D</text>
+<text x="297.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">D</text>
+<text x="343.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">E</text>
+<text x="343.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">E</text>
+<text x="481.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">F</text>
+<text x="481.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">F</text>
+<text x="527.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">G</text>
+<text x="527.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">G</text>
+<text x="573.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">H</text>
+<text x="573.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">H</text>
+<text x="619.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">I</text>
+<text x="619.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">I</text>
+<text x="665.7" y="172.3" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">J</text>
+<text x="665.7" y="995.7" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#24507a">J</text>
+<circle cx="412.7" cy="212.0" r="29.0" fill="#fff" stroke="#888" stroke-width="1.5" opacity="1"/>
+<circle cx="412.7" cy="948.0" r="29.0" fill="#fff" stroke="#888" stroke-width="1.5" opacity="1"/>
+<circle cx="125.2" cy="175.2" r="19.8" fill="#fff" stroke="#888" stroke-width="1.5" opacity="1"/>
+<circle cx="700.2" cy="175.2" r="19.8" fill="#fff" stroke="#888" stroke-width="1.5" opacity="1"/>
+<circle cx="125.2" cy="984.8" r="19.8" fill="#fff" stroke="#888" stroke-width="1.5" opacity="1"/>
+<circle cx="700.2" cy="984.8" r="19.8" fill="#fff" stroke="#888" stroke-width="1.5" opacity="1"/>
+<path d="M 343.7 304.0 L 481.7 304.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="343.7" cy="304.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="481.7" cy="304.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<path d="M 619.6999999999999 304.0 L 619.6999999999999 672.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="619.7" cy="304.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="619.7" cy="672.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<path d="M 481.7 672.0 L 297.70000000000005 810.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="481.7" cy="672.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="297.7" cy="810.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<path d="M 297.70000000000005 580.0 L 527.7 580.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="297.7" cy="580.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="527.7" cy="580.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<path d="M 619.6999999999999 580.0 L 619.6999999999999 626.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="619.7" cy="580.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="619.7" cy="626.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<path d="M 159.7 580.0 L 159.7 626.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="159.7" cy="580.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="159.7" cy="626.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<path d="M 297.70000000000005 626.0 L 297.70000000000005 948.0" fill="none" stroke="#7d3cc2" stroke-width="5" stroke-linecap="round" opacity="0.9" stroke-dasharray="9 6"/>
+<circle cx="297.7" cy="626.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<circle cx="297.7" cy="948.0" r="7.8" fill="#fff" stroke="#7d3cc2" stroke-width="2" opacity="1"/>
+<rect x="87.0" y="350.0" width="145.4" height="184.0" rx="5" fill="#2f7d5b" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="159.7" cy="396.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="159.7" cy="488.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="159.7" y="447.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" transform="rotate(-90 159.7 447.0)">T1 coil A</text>
+<rect x="593.0" y="350.0" width="145.4" height="184.0" rx="5" fill="#2f7d5b" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="665.7" cy="396.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="665.7" cy="488.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="665.7" y="447.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff" transform="rotate(-90 665.7 447.0)">T2 coil B</text>
+<line x1="251.7" y1="304.0" x2="251.7" y2="396.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="251.7" cy="304.0" r="24.4" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="251.7" cy="396.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="251.7" y="309.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D1</text>
+<line x1="343.7" y1="396.0" x2="343.7" y2="580.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="319.3" y="450.3" width="48.8" height="93.8" rx="5" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<rect x="319.3" y="455.3" width="48.8" height="7.0" rx="0" fill="#eee" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="396.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="343.7" cy="580.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="343.7" y="502.2" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D2</text>
+<line x1="297.7" y1="304.0" x2="297.7" y2="488.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="273.3" y="339.9" width="48.8" height="93.8" rx="5" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<rect x="273.3" y="344.9" width="48.8" height="7.0" rx="0" fill="#eee" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="297.7" cy="304.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="297.7" cy="488.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="297.7" y="391.8" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D3</text>
+<line x1="251.7" y1="488.0" x2="251.7" y2="580.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="251.7" cy="580.0" r="24.4" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="251.7" cy="488.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="251.7" y="585.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D4</text>
+<line x1="573.7" y1="304.0" x2="573.7" y2="396.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="573.7" cy="304.0" r="24.4" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="573.7" cy="396.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="573.7" y="309.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D5</text>
+<line x1="481.7" y1="396.0" x2="481.7" y2="580.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="457.3" y="450.3" width="48.8" height="93.8" rx="5" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<rect x="457.3" y="455.3" width="48.8" height="7.0" rx="0" fill="#eee" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="481.7" cy="396.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="481.7" cy="580.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="481.7" y="502.2" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D6</text>
+<line x1="527.7" y1="304.0" x2="527.7" y2="488.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="503.3" y="339.9" width="48.8" height="93.8" rx="5" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<rect x="503.3" y="344.9" width="48.8" height="7.0" rx="0" fill="#eee" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="527.7" cy="304.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="527.7" cy="488.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="527.7" y="391.8" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D7</text>
+<line x1="573.7" y1="488.0" x2="573.7" y2="580.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="573.7" cy="580.0" r="24.4" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="573.7" cy="488.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="573.7" y="585.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">D8</text>
+<rect x="631.2" y="580.0" width="80.5" height="184.0" rx="5" fill="#2d2d2d" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<rect x="691.0" y="580.0" width="20.7" height="184.0" rx="0" fill="#a9adb3" stroke="#555" stroke-width="1" opacity="1"/>
+<circle cx="665.7" cy="626.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="650.1" y="631.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">K</text>
+<circle cx="665.7" cy="672.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="650.1" y="677.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+<circle cx="665.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="650.1" y="723.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">G</text>
+<text x="706.2" y="676.0" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="bold" fill="#000" transform="rotate(-90 706.2 676.0)">Q1 TYN612  (tab)</text>
+<line x1="573.7" y1="626.0" x2="573.7" y2="718.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="573.7" cy="718.0" r="21.2" fill="#d9b98a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="573.7" cy="626.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="573.7" y="723.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#3a2500">R2</text>
+<line x1="527.7" y1="626.0" x2="527.7" y2="718.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="504.7" y="628.3" width="46.0" height="87.4" rx="5" fill="#e8a33a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="527.7" cy="626.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="527.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="527.7" y="677.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#3a2500">C2</text>
+<line x1="619.7" y1="718.0" x2="619.7" y2="810.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="619.7" cy="810.0" r="21.2" fill="#d9b98a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="619.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="619.7" y="815.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#3a2500">R1</text>
+<line x1="343.7" y1="810.0" x2="481.7" y2="810.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="365.8" y="785.6" width="93.8" height="48.8" rx="5" fill="#8a3b12" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<rect x="370.8" y="785.6" width="7.0" height="48.8" rx="0" fill="#eee" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="343.7" cy="810.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="481.7" cy="810.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="412.7" y="815.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">Z1</text>
+<line x1="251.7" y1="810.0" x2="297.7" y2="718.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="251.7" cy="810.0" r="48.3" fill="#222" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="297.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="251.7" y="809.0" font-family="DejaVu Sans" font-size="14" text-anchor="middle" font-weight="bold" fill="#fff">D9</text>
+<text x="251.7" y="825.0" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#fff">SR560</text>
+<circle cx="205.7" cy="672.0" r="72.7" fill="#20304a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="205.7" cy="718.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="190.1" y="723.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">+</text>
+<circle cx="205.7" cy="626.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="190.1" y="631.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">-</text>
+<text x="205.7" y="671.0" font-family="DejaVu Sans" font-size="14" text-anchor="middle" font-weight="bold" fill="#fff">C1</text>
+<text x="205.7" y="687.0" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#fff">220uF</text>
+<line x1="527.7" y1="856.0" x2="343.7" y2="856.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="378.2" y="834.8" width="115.0" height="42.3" rx="5" fill="#d9b98a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="527.7" cy="856.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="343.7" cy="856.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="435.7" y="861.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#3a2500">R3</text>
+<line x1="159.7" y1="856.0" x2="159.7" y2="948.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="159.7" cy="948.0" r="21.2" fill="#d9b98a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="159.7" cy="856.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="159.7" y="953.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#3a2500">R4</text>
+<line x1="205.7" y1="856.0" x2="205.7" y2="948.0" stroke="#777" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="182.7" y="858.3" width="46.0" height="87.4" rx="5" fill="#e8a33a" stroke="#000" stroke-width="1.5" opacity="0.9"/>
+<circle cx="205.7" cy="856.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<circle cx="205.7" cy="948.0" r="6.0" fill="#ddd" stroke="#444" stroke-width="1.2" opacity="1"/>
+<text x="205.7" y="907.0" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#3a2500">C3</text>
+<line x1="343.7" y1="718.0" x2="343.7" y2="1067.6" stroke="#444" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<line x1="343.7" y1="718.0" x2="343.7" y2="1067.6" stroke="#d63a2b" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<circle cx="343.7" cy="718.0" r="7.8" fill="#d63a2b" stroke="#000" stroke-width="1.5" opacity="1"/>
+<rect x="323.7" y="1064.6" width="40.0" height="20.0" rx="4" fill="#fff" stroke="#444" stroke-width="1" opacity="1"/>
+<text x="343.7" y="1079.6" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">IN+</text>
+<line x1="251.7" y1="948.0" x2="251.7" y2="1067.6" stroke="#444" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<line x1="251.7" y1="948.0" x2="251.7" y2="1067.6" stroke="#222222" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<circle cx="251.7" cy="948.0" r="7.8" fill="#222222" stroke="#000" stroke-width="1.5" opacity="1"/>
+<rect x="231.7" y="1064.6" width="40.0" height="20.0" rx="4" fill="#fff" stroke="#444" stroke-width="1" opacity="1"/>
+<text x="251.7" y="1079.6" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">IN-</text>
+<line x1="665.7" y1="856.0" x2="799.1" y2="856.0" stroke="#444" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<line x1="665.7" y1="856.0" x2="799.1" y2="856.0" stroke="#d63a2b" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<circle cx="665.7" cy="856.0" r="7.8" fill="#d63a2b" stroke="#000" stroke-width="1.5" opacity="1"/>
+<rect x="779.1" y="853.0" width="40.0" height="20.0" rx="4" fill="#fff" stroke="#444" stroke-width="1" opacity="1"/>
+<text x="799.1" y="868.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">BAT</text>
+<line x1="297.7" y1="856.0" x2="297.7" y2="1067.6" stroke="#444" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<line x1="297.7" y1="856.0" x2="297.7" y2="1067.6" stroke="#e6c34a" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<circle cx="297.7" cy="856.0" r="7.8" fill="#e6c34a" stroke="#000" stroke-width="1.5" opacity="1"/>
+<rect x="277.7" y="1064.6" width="40.0" height="20.0" rx="4" fill="#fff" stroke="#444" stroke-width="1" opacity="1"/>
+<text x="297.7" y="1079.6" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">SNS</text>
+<text x="850.0" y="130.0" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Parts</text>
+<rect x="846.0" y="143.0" width="568.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
+<text x="850.0" y="155.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Ref</text>
+<text x="884.0" y="155.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Part</text>
+<text x="960.0" y="155.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Holes</text>
+<text x="1080.0" y="155.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Note</text>
+<text x="850.0" y="172.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">T1</text>
+<text x="884.0" y="172.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">coil A</text>
+<text x="960.0" y="172.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A5  A7</text>
+<text x="1080.0" y="172.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">2-way 5 mm screw terminal, motor coil A</text>
+<text x="850.0" y="189.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">T2</text>
+<text x="884.0" y="189.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">coil B</text>
+<text x="960.0" y="189.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">J5  J7</text>
+<text x="1080.0" y="189.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">2-way 5 mm screw terminal, motor coil B</text>
+<text x="850.0" y="206.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D1</text>
+<text x="884.0" y="206.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="206.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K C3  A C5</text>
+<text x="1080.0" y="206.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">upright, body over C3, band down</text>
+<text x="850.0" y="223.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D2</text>
+<text x="884.0" y="223.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="223.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K E5  A E9</text>
+<text x="1080.0" y="223.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">flat, band toward row 5; slide body toward row 9</text>
+<text x="850.0" y="240.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D3</text>
+<text x="884.0" y="240.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="240.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K D3  A D7</text>
+<text x="1080.0" y="240.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">flat, band toward row 3; slide body toward row 3</text>
+<text x="850.0" y="257.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D4</text>
+<text x="884.0" y="257.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="257.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K C7  A C9</text>
+<text x="1080.0" y="257.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">upright, body over C9, band up</text>
+<text x="850.0" y="274.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D5</text>
+<text x="884.0" y="274.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="274.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K H3  A H5</text>
+<text x="1080.0" y="274.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">upright, body over H3, band down</text>
+<text x="850.0" y="291.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D6</text>
+<text x="884.0" y="291.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="291.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K F5  A F9</text>
+<text x="1080.0" y="291.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">flat, band toward row 5; slide body toward row 9</text>
+<text x="850.0" y="308.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D7</text>
+<text x="884.0" y="308.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="308.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K G3  A G7</text>
+<text x="1080.0" y="308.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">flat, band toward row 3; slide body toward row 3</text>
+<text x="850.0" y="325.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D8</text>
+<text x="884.0" y="325.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N5819</text>
+<text x="960.0" y="325.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K H7  A H9</text>
+<text x="1080.0" y="325.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">upright, body over H9, band up</text>
+<text x="850.0" y="342.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">Q1</text>
+<text x="884.0" y="342.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">TYN612</text>
+<text x="960.0" y="342.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K J10  A J11  G J12</text>
+<text x="1080.0" y="342.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">metal tab toward the right edge; tab is live (VG)</text>
+<text x="850.0" y="359.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">R2</text>
+<text x="884.0" y="359.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1k</text>
+<text x="960.0" y="359.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">H10  H12</text>
+<text x="1080.0" y="359.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">gate to cathode, body over H12</text>
+<text x="850.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C2</text>
+<text x="884.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">100nF</text>
+<text x="960.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">G10  G12</text>
+<text x="1080.0" y="376.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">gate noise filter</text>
+<text x="850.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">R1</text>
+<text x="884.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">100R</text>
+<text x="960.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I12  I14</text>
+<text x="1080.0" y="393.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">zener to gate, body over I14</text>
+<text x="850.0" y="410.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">Z1</text>
+<text x="884.0" y="410.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">1N4748A</text>
+<text x="960.0" y="410.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">K E14  A F14</text>
+<text x="1080.0" y="410.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">22 V 1 W zener, flat, band toward E</text>
+<text x="850.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D9</text>
+<text x="884.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SR560</text>
+<text x="960.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A C14  K D12</text>
+<text x="1080.0" y="427.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">or SB260. Upright over C14, band up; sleeve the long lead</text>
+<text x="850.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C1</text>
+<text x="884.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">220uF 35V</text>
+<text x="960.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">+ B12  - B10</text>
+<text x="1080.0" y="444.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">8 mm can. + in B12, stripe (-) in B10</text>
+<text x="850.0" y="461.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">R3</text>
+<text x="884.0" y="461.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">220k</text>
+<text x="960.0" y="461.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">G15  E15</text>
+<text x="1080.0" y="461.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">battery sense, upper; flat</text>
+<text x="850.0" y="478.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">R4</text>
+<text x="884.0" y="478.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">220k</text>
+<text x="960.0" y="478.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A15  A17</text>
+<text x="1080.0" y="478.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">battery sense, lower; body over A17</text>
+<text x="850.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C3</text>
+<text x="884.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">100nF</text>
+<text x="960.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">B15  B17</text>
+<text x="1080.0" y="495.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">battery sense filter</text>
+<text x="850.0" y="536.0" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Wires on the solder side (22 AWG, insulated)</text>
+<rect x="846.0" y="549.0" width="568.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
+<text x="850.0" y="561.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">From</text>
+<text x="900.0" y="561.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">To</text>
+<text x="950.0" y="561.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Purpose</text>
+<text x="850.0" y="578.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">E3</text>
+<text x="900.0" y="578.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">F3</text>
+<text x="950.0" y="578.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">VG across the channel</text>
+<text x="850.0" y="595.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I3</text>
+<text x="900.0" y="595.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I11</text>
+<text x="950.0" y="595.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">VG to Q1's middle leg</text>
+<text x="850.0" y="612.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">F11</text>
+<text x="900.0" y="612.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D14</text>
+<text x="950.0" y="612.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">VG to D9 and Z1</text>
+<text x="850.0" y="629.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D9</text>
+<text x="900.0" y="629.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">G9</text>
+<text x="950.0" y="629.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND across the channel</text>
+<text x="850.0" y="646.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I9</text>
+<text x="900.0" y="646.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">I10</text>
+<text x="950.0" y="646.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND to Q1's cathode</text>
+<text x="850.0" y="663.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A9</text>
+<text x="900.0" y="663.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">A10</text>
+<text x="950.0" y="663.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND to C1 -</text>
+<text x="850.0" y="680.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D10</text>
+<text x="900.0" y="680.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D17</text>
+<text x="950.0" y="680.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">GND to IN-, R4 and C3</text>
+<text x="850.0" y="721.0" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Wires leaving the board</text>
+<rect x="846.0" y="734.0" width="568.0" height="17.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="1" opacity="1"/>
+<text x="850.0" y="746.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Tag</text>
+<text x="900.0" y="746.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Hole</text>
+<text x="950.0" y="746.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#222">Goes to</text>
+<text x="850.0" y="763.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">IN+</text>
+<text x="900.0" y="763.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">E12</text>
+<text x="950.0" y="763.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">charger SOLAR IN +</text>
+<text x="850.0" y="780.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">IN-</text>
+<text x="900.0" y="780.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">C17</text>
+<text x="950.0" y="780.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">charger SOLAR IN -</text>
+<text x="850.0" y="797.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">BAT</text>
+<text x="900.0" y="797.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">J15</text>
+<text x="950.0" y="797.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">battery +, after the fuse</text>
+<text x="850.0" y="814.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">SNS</text>
+<text x="900.0" y="814.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">D15</text>
+<text x="950.0" y="814.0" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="normal" fill="#222">to A8 on the controller board (GP5)</text>
+<text x="850.0" y="855.0" font-family="DejaVu Sans" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Notes</text>
+<text x="850.0" y="873.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">Upright parts: the body stands over the named hole, and the other lead folds down</text>
+<text x="850.0" y="891.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">beside it. Sleeve that lead if it passes near another part.</text>
+<text x="850.0" y="909.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">T1 and T2: a coil's two wires go in the same terminal; their order doesn't matter.</text>
+<text x="850.0" y="927.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">Mount with the two M3 holes on the centre line. Q1 needs a clip-on heatsink on</text>
+<text x="850.0" y="945.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">its outer face, over the board edge, touching nothing: it is live.</text>
+<text x="850.0" y="963.0" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#333">SR560 leads may be too thick for the holes: solder 22 AWG wire to them.</text>
+</svg>

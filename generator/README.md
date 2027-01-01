@@ -15,6 +15,21 @@ about 24 V. The controller board needs only three wires: 5 V to BP30 and GND to
 BN30, in place of the USB-C breakout, and battery sense to A8 (GP5). The
 firmware doesn't read battery sense yet.
 
+### Quarter-size version
+
+The same circuit on an ElectroCookie quarter-size board (38 x 51 mm, 17 rows, no
+power rails). Build either one.
+
+![Quarter-size layout](generator-quarter.png)
+
+- It is tight, and the spacing assumes typical part sizes: place every part before
+  soldering any.
+- Four of the rectifier diodes, D9, R1, R2 and R4 stand upright.
+- C1 is 220 uF instead of 470 uF so that an 8 mm can fits. The charger board has
+  its own input capacitor.
+- SR560 leads may be too thick for the holes. Solder short 22 AWG wires to them.
+- The charger, battery protection, fuse and boost boards stay off this board.
+
 ## How it works
 
 - **D1-D8** rectify the two motor coils.
@@ -60,4 +75,5 @@ with a meter before connecting the charger.
 ## Rebuilding the drawings
 
     uv run --with cairosvg python generator/draw_generator.py
+    uv run --with cairosvg python generator/draw_quarter.py
     uv run --with schemdraw --with cairosvg python generator/draw_schematic.py
