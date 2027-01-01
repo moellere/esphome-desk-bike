@@ -13,7 +13,7 @@ runs the controller. Use it with the firmware's **Auto Sleep** switch.
 
 It is a second half-size Perma-Proto beside the controller board, because the
 free columns there are crossed by the rail jumpers and this side carries up to
-about 17 V. The controller board needs only three wires: 5 V to BP30 and GND to
+about 24 V. The controller board needs only three wires: 5 V to BP30 and GND to
 BN30, in place of the USB-C breakout, and battery sense to A8 (GP5). The
 firmware doesn't read battery sense yet.
 
@@ -43,13 +43,10 @@ power rails). Build either one.
   The boost would otherwise drain the cell far too low. Avoid cells labelled
   above about 4000 mAh: no 18650 holds that much.
 - **Crowbar (Z1, R1, R2, C2, Q1).** With no load, for instance once the cell is
-  full, the voltage rises with speed. At about 16 V (Z1, 15 V) Q1 shorts the generator until you stop pedaling. The coils limit the
+  full, the voltage rises with speed and the charger's limit is 28 V. At about
+  23 V Q1 shorts the generator until you stop pedaling. The coils limit the
   current to about 1.7 A, inside the motor's 2 A rating. Q1 then dissipates about
   2.4 W, so give it a clip-on heatsink; its tab is live.
-- **Why 15 V for Z1.** The CN3791 chip accepts 28 V, but the charger board's own
-  limit isn't published, so the crowbar trips well below that. Charging runs at
-  about 6 V and isn't affected. With a full battery it trips sooner, and charging
-  stays off until you stop pedaling.
 - **Boost.** Use one with a low idle current (TPS61023 type). Power-bank boards
   switch off at the controller's sleep current.
 
@@ -63,9 +60,9 @@ silicon-diode drops:
 | 400 rpm | 7 V | 0.2 W |
 | 500 rpm | 9 V | 1.8 W |
 | 600 rpm | 11 V | 3.6 W |
-| 800 rpm | 16 V: about where the crowbar trips if unloaded | 6.9 W |
+| 800 rpm | 16 V | 6.9 W |
 | 1000 rpm | 20 V | 8.3 W |
-| 1300 rpm | 27 V | 9.3 W |
+| 1300 rpm | 27 V: the crowbar trips if unloaded | 9.3 W |
 
 The controller needs roughly 0.6 W, so aim for **600 rpm at an easy cadence and
 no more than about 1000 rpm at your fastest**. Measure the flywheel's rpm and its
@@ -74,9 +71,8 @@ diameter where the wheel will touch, then:
     wheel diameter = flywheel diameter x flywheel rpm / motor rpm
 
 A bigger wheel turns the motor more slowly. If the wheel comes out impractically
-large, run it on a smaller radius of the flywheel. Before connecting the
-charger, check with a meter that the voltage collapses at about 16 V. If it
-passes 18 V, stop.
+large, run it on a smaller radius of the flywheel. Check the open-circuit voltage
+with a meter before connecting the charger.
 
 ## Rebuilding the drawings
 

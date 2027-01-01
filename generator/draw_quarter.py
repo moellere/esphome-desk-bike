@@ -54,7 +54,7 @@ PARTS = [
     ("R2", "1k", {"1": "H10", "2": "H12"}, "up:H12", "gate to cathode, body over H12"),
     ("C2", "100nF", {"1": "G10", "2": "G12"}, "cap", "gate noise filter"),
     ("R1", "100R", {"1": "I12", "2": "I14"}, "up:I14", "zener to gate, body over I14"),
-    ("Z1", "1N4744A", {"K": "E14", "A": "F14"}, "flat", "15 V 1 W zener, flat, band toward E"),
+    ("Z1", "1N4748A", {"K": "E14", "A": "F14"}, "flat", "22 V 1 W zener, flat, band toward E"),
     ("D9", "SR560", {"A": "C14", "K": "D12"}, "big:C14", "or SB260. Upright over C14, band up; sleeve the long lead"),
     ("C1", "220uF 35V", {"+": "B12", "-": "B10"}, "elco", "8 mm can. + in B12, stripe (-) in B10"),
     ("R3", "220k", {"1": "G15", "2": "E15"}, "flat", "battery sense, upper; flat"),
@@ -178,7 +178,7 @@ def main():
     T(X0, 64, "Top view, component side, letters A-J across and rows 1-17 down, as printed on the board. Each row is two "
       "5-hole strips, A-E and F-J.", size=12, fill="#444")
     T(X0, 82, "Dashed purple = insulated wire on the solder side. Red strips carry the raw generator voltage, up to "
-      "about 17 V.", size=12, fill="#a02010", weight="bold")
+      "about 24 V.", size=12, fill="#a02010", weight="bold")
     x, y = px(-1.9, -0.95)
     s.rect(x, y, 15 * P, 20 * P, fill="#eaf1f8", stroke="#24507a", width=2, rx=18)
     for (r, side), n in STRIPS.items():

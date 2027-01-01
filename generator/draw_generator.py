@@ -39,7 +39,7 @@ PARTS += [
     ("R1", "res", "100R", ["G15", "G17"], "zener to gate"),
     ("R2", "res", "1k", ["F13", "F15"], "gate to cathode"),
     ("C2", "cap", "100nF", ["J13", "J15"], "gate noise filter"),
-    ("Z1", "diode", "1N4744A", ["TP17", "J17"], "15 V 1 W zener, band toward the TP rail"),
+    ("Z1", "diode", "1N4748A", ["TP17", "J17"], "22 V 1 W zener, band toward the TP rail"),
     ("D9", "diode", "SB260", ["J20", "TP20"], "or SR560. Band toward row J: keeps C1 out of the crowbar"),
     ("C1", "elco", "470uF 35V", ["G20", "G22"], "+ in G20, stripe (-) in G22"),
     ("T3", "term", "charger", ["G25", "G27"], "2-way screw terminal: G25 = IN+, G27 = IN-"),
@@ -144,7 +144,7 @@ def main():
     s = L.Svg(1700, 1260)
     s.text(L.X0, 40, "Desk-bike generator board, on a second half-size Perma-Proto", size=22, weight="bold")
     s.text(L.X0, 66, "Top view, component side. The top + rail carries the raw generator voltage (up to about "
-           "17 V), NOT 5 V. The bottom + rail is unused.", size=12, fill="#a02010", weight="bold")
+           "24 V), NOT 5 V. The bottom + rail is unused.", size=12, fill="#a02010", weight="bold")
     s.text(L.X0, 84, "Dashed purple = insulated wire on the solder side. Solid green = jumper on top. "
            "Diodes stand upright; the band is the white end.", size=12, fill="#444")
     L.draw_board(s)

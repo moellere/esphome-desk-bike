@@ -68,7 +68,7 @@ s.line(970, 390, 970, 450, stroke=BAT, width=3)
 T(995, 417, "3 A fuse", size=13, weight="bold")
 T(995, 433, "close to P+", size=11, fill="#444")
 
-T(540, 170, "up to 17 V", size=11, anchor="middle", fill=RAW, weight="bold")
+T(540, 170, "up to 24 V", size=11, anchor="middle", fill=RAW, weight="bold")
 T(890, 170, "up to 4.2 V", size=11, anchor="middle", fill=BAT, weight="bold")
 T(1265, 170, "5 V", size=11, anchor="middle", fill=V5, weight="bold")
 T(540, 298, "GND", size=11, anchor="middle")
@@ -109,7 +109,7 @@ notes(360, 590, "Connect in this order", [
     "2. The other wires, except SOLAR + and BP30.",
     "3. Fuse in, check for 5 V at the boost. Fuse out,",
     "    connect BP30, fuse in.",
-    "4. Check IN+ while pedaling: it must stay below 18 V.",
+    "4. Check IN+ while pedaling: it must stay below 25 V.",
     "5. Stop pedaling, then connect IN+ to SOLAR +."])
 notes(1060, 560, "USB", [
     "Disconnect the boost's 5 V wire before",
